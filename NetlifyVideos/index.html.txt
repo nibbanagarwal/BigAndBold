@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <h2>My Video Files</h2>
+    <ul>
+      <li><a href="Videos/4_way_stretch.mp4">Sample Video 1</a></li>
+
+    </ul>
+  </body>
+</html>
